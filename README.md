@@ -241,3 +241,6 @@ Added solver performance documentation.
 
 ## Scramble Testing
 Added scramble testing methodology.
+
+## Memory Management
+Documented search memory considerations.
