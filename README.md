@@ -232,3 +232,6 @@ Added search pruning documentation.
 
 ## OOP Architecture
 Documented inheritance and polymorphism usage.
+
+## Data Structures
+Documented vector and unordered map usage.
