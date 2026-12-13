@@ -235,3 +235,6 @@ Documented inheritance and polymorphism usage.
 
 ## Data Structures
 Documented vector and unordered map usage.
+
+## Performance
+Added solver performance documentation.
