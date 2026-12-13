@@ -182,4 +182,12 @@ Open source - use freely for educational purposes
 ## References
 - Rubik's Cube theory and group theory
 - Pattern database heuristics for admissible search
-- Bitboard representations for game state compression
+- Bitboard representations for game state compression"# Rubik's Cube Solver" 
+"" 
+"A 3x3 Rubik's Cube solver implemented in C++ using BFS, DFS, IDDFS, and Korf's IDA* search algorithms." 
+"" 
+"Features:" 
+"- Object-Oriented Cube Representation" 
+"- Multiple Search Algorithms" 
+"- Corner Pattern Database" 
+"- Pruning Tables" 
