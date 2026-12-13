@@ -208,3 +208,6 @@ Implemented cube state representation using custom C++ classes.
 
 ## Cube Rotations
 Added documentation for face rotation operations.
+
+## BFS Algorithm
+Documented breadth-first search implementation.
