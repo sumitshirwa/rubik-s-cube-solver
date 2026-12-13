@@ -205,3 +205,6 @@ Open source - use freely for educational purposes
 
 ## Cube Representation
 Implemented cube state representation using custom C++ classes.
+
+## Cube Rotations
+Added documentation for face rotation operations.
