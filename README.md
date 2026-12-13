@@ -220,3 +220,6 @@ Added iterative deepening search explanation.
 
 ## IDA Star Algorithm
 Added Korf's IDA star search documentation.
+
+## Heuristic Search
+Explained heuristic-based search optimization.
