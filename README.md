@@ -226,3 +226,6 @@ Explained heuristic-based search optimization.
 
 ## Pattern Database
 Documented corner pattern database functionality.
+
+## Search Pruning
+Added search pruning documentation.
