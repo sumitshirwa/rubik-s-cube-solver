@@ -238,3 +238,6 @@ Documented vector and unordered map usage.
 
 ## Performance
 Added solver performance documentation.
+
+## Scramble Testing
+Added scramble testing methodology.
