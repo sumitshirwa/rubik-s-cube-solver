@@ -211,3 +211,6 @@ Added documentation for face rotation operations.
 
 ## BFS Algorithm
 Documented breadth-first search implementation.
+
+## DFS Algorithm
+Documented depth-first search implementation.
