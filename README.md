@@ -229,3 +229,6 @@ Documented corner pattern database functionality.
 
 ## Search Pruning
 Added search pruning documentation.
+
+## OOP Architecture
+Documented inheritance and polymorphism usage.
