@@ -214,3 +214,6 @@ Documented breadth-first search implementation.
 
 ## DFS Algorithm
 Documented depth-first search implementation.
+
+## IDDFS Algorithm
+Added iterative deepening search explanation.
