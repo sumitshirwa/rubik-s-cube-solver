@@ -223,3 +223,6 @@ Added Korf's IDA star search documentation.
 
 ## Heuristic Search
 Explained heuristic-based search optimization.
+
+## Pattern Database
+Documented corner pattern database functionality.
