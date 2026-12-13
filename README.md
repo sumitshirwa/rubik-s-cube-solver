@@ -202,3 +202,6 @@ Open source - use freely for educational purposes
 - Corner Pattern Database
 - Pruning Tables
 
+
+## Cube Representation
+Implemented cube state representation using custom C++ classes.
