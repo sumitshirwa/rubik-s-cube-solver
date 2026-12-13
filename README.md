@@ -217,3 +217,6 @@ Documented depth-first search implementation.
 
 ## IDDFS Algorithm
 Added iterative deepening search explanation.
+
+## IDA Star Algorithm
+Added Korf's IDA star search documentation.
