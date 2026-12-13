@@ -191,3 +191,14 @@ Open source - use freely for educational purposes
 "- Multiple Search Algorithms" 
 "- Corner Pattern Database" 
 "- Pruning Tables" 
+
+
+## Algorithms Implemented
+
+- Breadth-First Search (BFS)
+- Depth-First Search (DFS)
+- Iterative Deepening DFS (IDDFS)
+- Korf's IDA* Search
+- Corner Pattern Database
+- Pruning Tables
+
