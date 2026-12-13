@@ -244,3 +244,5 @@ Added scramble testing methodology.
 
 ## Memory Management
 Documented search memory considerations.
+## Future Improvements
+Listed potential solver enhancements.
